@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sistema de gerenciamento de clientes e endereços.">
+
+    <title>Sistema de Clientes</title>
+
+    <!-- Arquivo de estilos principal -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- Estrutura principal da aplicação -->
+    <div class="app-container">
+
+        <!-- Menu lateral -->
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+                <h2>Gestão de Clientes</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="index.html" class="active">
+                            Dashboard
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./pages/clientes.html">
+                            Clientes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./pages/cadastro.html">
+                            Novo Cliente
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- Área de conteúdo -->
+        <main class="main-content">
+
+            <!-- Cabeçalho -->
+            <header class="header">
+
+                <div class="header-title">
+                    <h1>Dashboard</h1>
+                    <p>Visão geral do sistema</p>
+                </div>
+
+            </header>
+
+            <!-- Conteúdo principal -->
+            <section class="dashboard-content">
+
+                <div class="welcome-message">
+                    <h2>Bem-vindo ao Sistema de Clientes!</h2>
+
+                    <p>
+                        Gerencie seus clientes e seus respectivos endereços
+                        em um único lugar.
+                    </p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="./js/api.js"></script>
+<script>
+    testarAPI();
+</script>
+
+</body>
+
+</html>

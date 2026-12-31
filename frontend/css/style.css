@@ -1,0 +1,156 @@
+
+/* ==============================
+   1. Configurações gerais
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* ==============================
+   2. Estrutura principal
+============================== */
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ==============================
+   3. Menu lateral
+============================== */
+
+.sidebar {
+    width: 250px;
+    background-color: #1e293b;
+    color: #fff;
+    padding: 25px 15px;
+}
+
+.sidebar-header {
+    padding: 0 10px 30px;
+}
+
+.sidebar-header h2 {
+    font-size: 20px;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+}
+
+.sidebar-nav li {
+    margin-bottom: 8px;
+}
+
+.sidebar-nav a {
+    display: block;
+    padding: 13px 15px;
+    color: #cbd5e1;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+    background-color: #334155;
+    color: #fff;
+}
+
+/* ==============================
+   4. Área principal
+============================== */
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+/* ==============================
+   5. Cabeçalho
+============================== */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header-title h1 {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.header-title p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* ==============================
+   6. Conteúdo do Dashboard
+============================== */
+
+.dashboard-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.welcome-message h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.welcome-message p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* ==============================
+   7. Responsividade
+============================== */
+
+@media (max-width: 768px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .sidebar-header {
+        padding-bottom: 15px;
+    }
+
+    .sidebar-nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .sidebar-nav li {
+        margin-bottom: 0;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .header-title h1 {
+        font-size: 24px;
+    }
+}
